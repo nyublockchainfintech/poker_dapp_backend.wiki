@@ -1,7 +1,5 @@
 ## Resources
 
-## References
-
 Communative Encryption
 
 * [Cryptography Fundamentals: Commutative Encryption](https://billatnapier.medium.com/cryptography-fundamentals-commutative-encryption-19ba4c4c2173#:~:text=With%20commutative%20encryption%2C%20we%20can,can%20decrypt%20in%20any%20order.)
