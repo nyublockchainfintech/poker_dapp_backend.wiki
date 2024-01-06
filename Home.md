@@ -13,18 +13,16 @@ Mental Pokeer
 * [Fast Mental Poker Protocol](https://eprint.iacr.org/2009/439.pdf)
 * [Mental Poker Github](https://github.com/zachratliff/mental-poker)
 
-Game State
-
-* When a player cashes out of the game, the player calls the smart contract
-  from the client side. They send a signed snapshot (signed by everyone) of the
-  last valid game balances
-* I have to track the game state separately
-
 ## System Architecture
 
 ![IMG_9582](https://github.com/nyublockchainfintech/poker_dapp_backend/assets/101539084/cc5ac307-9535-4574-a489-bf18b177bfdd)
 
 ## Roadmap
 
-* ...
+Game State
+
+* When a player cashes out of the game, the player calls the smart contract
+  from the client side. They send a signed snapshot (signed by everyone) of the
+  last valid game balances
+* I have to track the game state separately
 
