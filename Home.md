@@ -1,5 +1,5 @@
 ## Contents
 
 - [Resources](Resources)
-- [System Architecture](System/ Architecture)
+- [System Architecture](Architecture)
 - [Project Roadmap](Roadmap)
